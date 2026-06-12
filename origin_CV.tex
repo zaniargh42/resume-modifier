@@ -1,0 +1,83 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.5in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage[sfdefault]{roboto}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{accent}{HTML}{1F4E79}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\setlist[itemize]{leftmargin=1.8em, itemsep=1pt, topsep=2pt}
+
+\titleformat{\section}
+{\large\bfseries\color{accent}}
+{}{0pt}{}[\vspace{-3pt}\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\newcommand{\resumeItem}[1]{\item #1}
+\newcommand{\resumeSubheading}[4]{%
+\begin{tabularx}{\textwidth}{X r}
+\textbf{#1} & #2 \\
+\textit{#3} & \textit{#4} \\
+\end{tabularx}\vspace{1pt}
+}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Zaniar Ghaderi}}\\[4pt]
+Vaasa, Finland \;\textbullet\; (358) 449516471 \;\textbullet\; \href{mailto:zaniargh42@gmail.com}{zaniargh42@gmail.com}
+\;\textbullet\; \href {https://www.linkedin.com/in/zaniargh42}{linkedin} \;\textbullet\;
+\href{https://github.com/zaniargh42}{github}
+\end{center}
+% SKILLS_START
+\section{Skills}
+\textbf{Programming:} Python, SQL, Power BI, data automation, AI agents\\
+\textbf{Analytics:} Statistical analysis, A/B testing, Machine Learning\\
+\textbf{Business:} Lean Six Sigma, Process mining, KPI monitoring
+% SKILLS_END
+\section{Experience}
+\resumeSubheading
+{DATA ANALYST}{Aug. 2022 -- Jul. 2025}
+{MtnIrancell}{}
+\begin{itemize}
+\resumeItem{Centralized 10+ daily usage and revenue reports into automated Power BI dashboards, improving reporting reliability and data-driven decision support.}
+\resumeItem{Applied SQL, Python, and A/B testing to detect a 7\% daily revenue loss and translate findings into actionable recommendations.}
+\resumeItem{Developed a GenAI reporting application that reduced manual reporting by 30\% and strengthened automation across recurring analytics workflows.}
+\resumeItem{Built forecasting and performance-monitoring workflows with SQL and Python, improving daily market share forecast accuracy to 85\%.}
+\resumeItem{Designed a BNPL customer credit scoring framework with model validation and peer review, achieving 65\% prediction accuracy.}
+\end{itemize}
+\vspace{4pt}
+
+\resumeSubheading
+{DATA SCIENTIST}{Apr. 2020 -- Mar. 2022}
+{FleetSpark}{}
+\begin{itemize}
+\resumeItem{Developed machine learning models that reduced fuel consumption by 5\% by transforming operational data into predictive insights and performance reports.}
+\resumeItem{Built and validated a driver action prediction model, achieving 75\% accuracy in behavioral classification.}
+\resumeItem{Collaborated in an agile, cross-functional environment to deliver data-driven solutions that improved operational fleet performance.}
+\end{itemize}
+
+\section{Education}
+\textbf{M.Sc. in Industrial System Analytics} -- \textit{University of Vaasa, Vaasa, Finland} \hfill Aug. 2025 -- Jul. 2026\\
+\textbf{M.Sc. in Industrial System Engineering} -- \textit{Tarbiat Modares University, Tehran, Iran} \hfill Sep. 2017 -- Dec. 2019\\
+\textbf{B.Sc. in Industrial Engineering} -- \textit{University of Kurdestan, Sanandaj, Iran} \hfill Sep. 2012 -- Sep. 2017
+
+
+\section{Languages}
+\textbf{English:} C1  \;\textbullet\; \textbf{German:} A1 
+
+\section{Certifications}
+\begin{itemize}
+\resumeItem{\href{https://www.coursera.org/account/accomplishments/verify/E9VJTY9ALO4H?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course}{Foundations of Business Intelligence} -- Coursera.}
+\resumeItem{\href{https://quera.org/certificate/ZKdigbBj/}{LLM Applications Development} -- Quera.}
+\end{itemize}
+
+\end{document}
